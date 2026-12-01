@@ -908,6 +908,7 @@
         imageCredit: "Photo: AWeith (CC BY-SA 4.0, via Wikimedia Commons)",
         zoom: true,
         zoomFocus: "50% 40%",
+        zoomLevels: [8, 5, 3],
         maxGuesses: 3
       },
       countries: {
@@ -929,6 +930,9 @@
        Put  zoom: true  and  zoomFocus: "50% 40%"  inside the animal block for a close-up photo
        that pulls back after each wrong guess. zoomFocus is the spot to zoom into, as
        "across% down%" (50% 50% is the center). Use it only on easier animals.
+       Optional: zoomLevels: [6, 3.5, 2] sets the magnification for the first view, after one
+       wrong guess and after two (default is [4, 2.6, 1.6]). Use bigger numbers for a photo
+       that needs a tighter close-up. Very high zoom can blur a low-resolution photo.
        For North American animals, set  mode: "states"  and list states, provinces or Mexican
        states in "accepted" (for example ["Colorado", "Montana", "Alberta"]). Leave it as
        "countries" for everything else.
@@ -945,6 +949,7 @@
         imageCredit: "Photo: AUTHOR (LICENSE, via Wikimedia Commons)",
         zoom: false,
         zoomFocus: "50% 50%",
+        zoomLevels: [4, 2.6, 1.6],
         maxGuesses: 3
       },
       countries: {
